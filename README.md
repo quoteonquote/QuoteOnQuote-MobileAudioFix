@@ -1,6 +1,6 @@
 # QuoteOnQuote MobileAudioFix
 
-A Valenced plugin for Discord on Android that gives you more control over your microphone, call audio routing and voice processing.
+A Valenced plugin for Discord on Android, built to give you more control over microphone quality, Bluetooth audio routing and voice processing — all from one integrated settings panel.
 
 ## Features
 
@@ -11,6 +11,23 @@ A Valenced plugin for Discord on Android that gives you more control over your m
 - **Voice tools:** pitch shifting, hall reverb, microphone monitoring and soundboard playback.
 - **Advanced audio:** force mono, experimental stereo microphone and soundboard modes, higher bitrate requests and bass-filter bypass.
 - **Additional call controls:** speaking-indicator and displayed voice-state options.
+
+## Screenshots
+
+<details>
+<summary>Preview the plugin interface</summary>
+
+<p align="center">
+  <img src="assets/quick-settings.webp" alt="Advanced Quote Settings in Discord's call settings" width="370">
+</p>
+<p align="center"><sub>Quick access to Advanced Quote Settings and Force Mono.</sub></p>
+
+<p align="center">
+  <img src="assets/advanced-settings.webp" alt="Full QuoteOnQuote MobileAudioFix settings panel" width="370">
+</p>
+<p align="center"><sub>Audio routing, microphone processing, gain, voice tools and live audio diagnostics.</sub></p>
+
+</details>
 
 ## Compatibility
 
@@ -36,12 +53,29 @@ See the [Valenced add-on guide](https://valenced.app/docs/installing-plugins/) f
 - Use headphones with microphone monitoring to avoid feedback. Start with low gain to avoid clipping.
 - Fake mute/deafen can change displayed states without actually stopping microphone transmission; do not rely on them for privacy.
 - Native audio hooks are version-specific. If you have problems, disable the plugin and reload Discord.
-- This is an unofficial client modification, not affiliated with Discord or Valenced. Client modifications may violate Discord's terms; use at your own discretion.
 
 ## Issues
 
 When reporting a problem, include your Android device, Android version, Discord version, Valenced version, audio route and steps to reproduce it. Remove any personal information from logs.
 
-## Credits and licensing
+## Third-party licensing
 
 The plugin includes Frida 17.27.6 (Android ARM64 Gadget). See [third-party notices](THIRD_PARTY_NOTICES.md) and the bundled license texts. This repository documents the packaged plugin; original development source and build instructions are not included. No separate license for the plugin's own code has been specified here.
+
+## Star History
+
+Thanks to everyone testing the plugin, sharing feedback and reporting issues. <3
+
+This repository is private, so a live chart from [Star History](https://www.star-history.com/) requires separately authorized access. No access token is embedded in this README.
+
+## Credits
+
+- **Author:** [Quote (QuoteOnQuote)](https://github.com/quoteonquote)
+- **AI-assisted development:** [OpenAI Codex](https://openai.com/codex/) (credited in the plugin)
+- **Documentation and GitHub setup:** [ChatGPT](https://chatgpt.com/)
+
+[<img src="https://github.com/quoteonquote.png?size=64" width="48" alt="QuoteOnQuote">](https://github.com/quoteonquote)
+
+---
+
+<sub>QuoteOnQuote MobileAudioFix is an independent, unofficial project. It is not affiliated with, endorsed by, or sponsored by Discord, Valenced, OpenAI or their respective developers. Client modifications may violate Discord's terms; use at your own discretion.</sub>
