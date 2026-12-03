@@ -1,0 +1,47 @@
+# QuoteOnQuote MobileAudioFix
+
+A Valenced plugin for Discord on Android that gives you more control over your microphone, call audio routing and voice processing.
+
+## Features
+
+- **Audio routing:** phone speaker, Bluetooth media playback, Bluetooth headset microphone and split audio routing.
+- **Pure Audio:** disables Discord noise suppression and automatic microphone gain.
+- **Microphone gain:** adjustable boost from -12 to +40 dB, with limiter, soft clipper or no peak protection, plus input/output level meters.
+- **Microphone EQ:** built-in presets and a customizable four-band equalizer.
+- **Voice tools:** pitch shifting, hall reverb, microphone monitoring and soundboard playback.
+- **Advanced audio:** force mono, experimental stereo microphone and soundboard modes, higher bitrate requests and bass-filter bypass.
+- **Additional call controls:** speaking-indicator and displayed voice-state options.
+
+## Compatibility
+
+- Android ARM64 (`arm64-v8a`) for native audio features.
+- Discord **352.6** (exact version required by the plugin manifest).
+- Valenced with `valenced.api` version `>=1 <2`.
+- The optional **Preserve mic low end** capture preset requires a separate root helper (0.5.4), which is not included in this release. Ordinary in-app gain is separate from that helper.
+
+Higher bitrate and stereo modes depend on the call, device and audio route. Some changes require rejoining the call. Other Discord versions and iOS are not supported by this release.
+
+## Installation
+
+1. Install [Valenced](https://valenced.app/docs/installation/) for the compatible Discord version.
+2. Download `QuoteOnQuote-MobileAudioFix-1.0.0.zip` from the [latest release](../../releases/latest). Do not download the automatically generated source-code ZIP.
+3. In Discord, open **Settings > Valenced > Plugins**, then tap the settings gear.
+4. Under **Advanced**, choose **Install from file** and select the downloaded plugin ZIP.
+5. Confirm installation, enable the plugin and reload Discord if prompted.
+
+See the [Valenced add-on guide](https://valenced.app/docs/installing-plugins/) for details. Sideloaded plugins do not update automatically.
+
+## Notes
+
+- Use headphones with microphone monitoring to avoid feedback. Start with low gain to avoid clipping.
+- Fake mute/deafen can change displayed states without actually stopping microphone transmission; do not rely on them for privacy.
+- Native audio hooks are version-specific. If you have problems, disable the plugin and reload Discord.
+- This is an unofficial client modification, not affiliated with Discord or Valenced. Client modifications may violate Discord's terms; use at your own discretion.
+
+## Issues
+
+When reporting a problem, include your Android device, Android version, Discord version, Valenced version, audio route and steps to reproduce it. Remove any personal information from logs.
+
+## Credits and licensing
+
+The plugin includes Frida 17.27.6 (Android ARM64 Gadget). See [third-party notices](THIRD_PARTY_NOTICES.md) and the bundled license texts. This repository documents the packaged plugin; original development source and build instructions are not included. No separate license for the plugin's own code has been specified here.

@@ -1,0 +1,4 @@
+Frida 17.27.6 Android ARM64 Gadget
+https://github.com/frida/frida/releases/download/17.27.6/frida-gadget-17.27.6-android-arm64.so.xz
+SHA-256: efb0454980b04270d16cbc0f616fac49d07eae708537bf013480c51a16362a56
+Source: https://github.com/frida/frida-core
