@@ -1,1 +1,2 @@
 faf80d4ad001545fa8333204892df779c62134ff5876f504794bfc83ba16af18  QuoteOnQuote-MobileAudioFix-1.0.0.zip
+7fe6a8e10e40e4ce3c12f4354cda3692547e580740514b3299963ba6e996671e  QuoteOnQuote-MobileAudioFix-1.0.1.zip
