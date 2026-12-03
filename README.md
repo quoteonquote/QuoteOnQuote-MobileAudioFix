@@ -9,7 +9,8 @@ A Valenced plugin for Discord on Android, built to give you more control over mi
 - **Microphone gain:** adjustable boost from -12 to +40 dB, with limiter, soft clipper or no peak protection, plus input/output level meters.
 - **Microphone EQ:** built-in presets and a customizable four-band equalizer.
 - **Voice tools:** pitch shifting, hall reverb, microphone monitoring and soundboard playback.
-- **Advanced audio:** force mono, experimental stereo microphone and soundboard modes, higher bitrate requests and bass-filter bypass.
+- **Advanced audio:** force mono, experimental stereo microphone and soundboard modes, bass-filter bypass, and (v1.0.1) adjustable 8–96 kb/s bitrate targets with VBR/CBR selection.
+- **Discord Voice Gain (v1.0.1):** boosts the outgoing voice and soundboard mix by 1.0×–24.0× before Opus encoding. High settings can clip.
 - **Additional call controls:** speaking-indicator and displayed voice-state options.
 
 ## Screenshots
@@ -41,7 +42,7 @@ Higher bitrate and stereo modes depend on the call, device and audio route. Some
 ## Installation
 
 1. Install [Valenced](https://valenced.app/docs/installation/) for the compatible Discord version.
-2. Download `QuoteOnQuote-MobileAudioFix-1.0.0.zip` from the [latest release](../../releases/latest). Do not download the automatically generated source-code ZIP.
+2. Download the versioned `QuoteOnQuote-MobileAudioFix-*.zip` plugin asset from the [latest release](../../releases/latest). Do not download the automatically generated source-code ZIP.
 3. In Discord, open **Settings > Valenced > Plugins**, then tap the settings gear.
 4. Under **Advanced**, choose **Install from file** and select the downloaded plugin ZIP.
 5. Confirm installation, enable the plugin and reload Discord if prompted.
