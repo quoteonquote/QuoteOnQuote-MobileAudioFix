@@ -68,13 +68,18 @@ Thanks to everyone testing the plugin, sharing feedback and reporting issues. <3
 
 This repository is private, so a live chart from [Star History](https://www.star-history.com/) requires separately authorized access. No access token is embedded in this README.
 
-## Credits
+## Credits & Contributors
 
-- **Author:** [Quote (QuoteOnQuote)](https://github.com/quoteonquote)
-- **AI-assisted development:** [OpenAI Codex](https://openai.com/codex/) (credited in the plugin)
-- **Documentation and GitHub setup:** [ChatGPT](https://chatgpt.com/)
+<p>
+  <a href="https://github.com/quoteonquote"><img src="https://github.com/quoteonquote.png?size=96" width="48" alt="Quote"></a>
+  <a href="https://github.com/codex"><img src="https://github.com/codex.png?size=96" width="48" alt="OpenAI Codex"></a>
+</p>
 
-[<img src="https://github.com/quoteonquote.png?size=64" width="48" alt="QuoteOnQuote">](https://github.com/quoteonquote)
+- **Author & maintainer:** [Quote (QuoteOnQuote)](https://github.com/quoteonquote)
+- **AI coding contributor:** [OpenAI Codex (@codex)](https://github.com/codex) — AI-assisted plugin development.
+- **AI documentation contributor:** [ChatGPT](https://chatgpt.com/) — README, release preparation, repository setup and documentation improvements.
+
+<sub>Built by Quote with help from Codex and ChatGPT. AI assistance is credited separately from human authorship and project ownership.</sub>
 
 ---
 
