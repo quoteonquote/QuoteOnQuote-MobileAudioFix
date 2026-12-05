@@ -67,7 +67,13 @@ The plugin includes Frida 17.27.6 (Android ARM64 Gadget). See [third-party notic
 
 Thanks to everyone testing the plugin, sharing feedback and reporting issues. <3
 
-This repository is private, so a live chart from [Star History](https://www.star-history.com/) requires separately authorized access. No access token is embedded in this README.
+<a href="https://www.star-history.com/#quoteonquote/QuoteOnQuote-MobileAudioFix&amp;Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=quoteonquote/QuoteOnQuote-MobileAudioFix&amp;type=Date&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=quoteonquote/QuoteOnQuote-MobileAudioFix&amp;type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=quoteonquote/QuoteOnQuote-MobileAudioFix&amp;type=Date" />
+  </picture>
+</a>
 
 ## Credits & Contributors
 
